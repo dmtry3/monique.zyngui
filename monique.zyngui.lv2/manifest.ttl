@@ -1,0 +1,10 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<https://surge-synthesizer.github.io/lv2/MoniqueMonosynth> ui:ui <http://zynthian.org/plugins/zyngui/user/monique#monique> .
+
+<http://zynthian.org/plugins/zyngui/user/monique#monique>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_monique.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_monique.html> .
